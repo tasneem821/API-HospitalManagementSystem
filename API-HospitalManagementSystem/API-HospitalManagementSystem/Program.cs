@@ -1,4 +1,7 @@
 
+using API_HospitalManagementSystem.Contexts;
+using Microsoft.EntityFrameworkCore;
+
 namespace API_HospitalManagementSystem
 {
     public class Program
@@ -13,7 +16,10 @@ namespace API_HospitalManagementSystem
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             //builder.Services.AddOpenApi();
             builder.Services.AddSwaggerGen();
-
+            builder.Services.AddDbContext<ClinicDbContext>(options =>
+            {
+                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
+            });
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
