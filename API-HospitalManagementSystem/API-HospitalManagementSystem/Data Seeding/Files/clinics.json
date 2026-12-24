@@ -1,0 +1,23 @@
+﻿[
+  {
+    "name": "Cardiology Outpatient Clinic",
+    "specialty": "Cardiology",
+    "location": "Building A, Floor 2, Suite 204",
+    "phone": "+20-2-3835-1001",
+    "isActive": true
+  },
+  {
+    "name": "Orthopedic & Sports Rehab Clinic",
+    "specialty": "Orthopedics",
+    "location": "Building B, Ground Floor, Room 102",
+    "phone": "+20-2-3835-1042",
+    "isActive": true
+  },
+  {
+    "name": "Pediatric Care Unit",
+    "specialty": "Pediatrics",
+    "location": "Building C, Floor 1, Suite 110",
+    "phone": "+20-2-3835-1088",
+    "isActive": false
+  }
+]
