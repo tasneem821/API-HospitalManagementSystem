@@ -17,7 +17,9 @@ namespace API_HospitalManagementSystem
 
             // Add services to the container.
 
-            builder.Services.AddControllers();
+            builder.Services.AddControllers()
+    .AddJsonOptions(options =>
+        options.JsonSerializerOptions.Converters.Add(new System.Text.Json.Serialization.JsonStringEnumConverter()));
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             //builder.Services.AddOpenApi();
             builder.Services.AddSwaggerGen();
@@ -31,6 +33,8 @@ namespace API_HospitalManagementSystem
             });
             builder.Services.AddScoped(typeof(IGenericReposatiry<>),typeof(GenericReposatiry<>));
             builder.Services.AddScoped<IClinicService, ClinicService>();
+            builder.Services.AddScoped<IDoctorRepository, DoctorRepository>();
+            builder.Services.AddScoped<IDoctorService, DoctorService>();
             var app = builder.Build();
             await app.MigrateAndSeedAsync();
             // Configure the HTTP request pipeline.

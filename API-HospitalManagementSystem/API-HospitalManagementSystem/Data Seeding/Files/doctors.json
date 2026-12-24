@@ -1,0 +1,26 @@
+﻿[
+  {
+    "fullName": "Dr. Ahmed Hassan",
+    "email": "a.hassan@hospital.example.com",
+    "phone": "+20-2-3835-2001",
+    "title": "Consultant",
+    "yearsOfExperience": 15,
+    "clinicName": "Cardiology Outpatient Clinic"
+  },
+  {
+    "fullName": "Dr. Sara Mansour",
+    "email": "s.mansour@hospital.example.com",
+    "phone": "+20-2-3835-2002",
+    "title": "Specialist",
+    "yearsOfExperience": 8,
+    "clinicName": "Orthopedic & Sports Rehab Clinic"
+  },
+  {
+    "fullName": "Dr. Karim Nabil",
+    "email": "k.nabil@hospital.example.com",
+    "phone": "+20-2-3835-2003",
+    "title": "Resident",
+    "yearsOfExperience": 3,
+    "clinicName": "Pediatric Care Unit"
+  }
+]
