@@ -1,5 +1,7 @@
 
 using API_HospitalManagementSystem.Contexts;
+using API_HospitalManagementSystem.Reposatiries.Classes;
+using API_HospitalManagementSystem.Reposatiries.Interfaces;
 using Microsoft.EntityFrameworkCore;
 
 namespace API_HospitalManagementSystem
@@ -20,6 +22,7 @@ namespace API_HospitalManagementSystem
             {
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
             });
+            builder.Services.AddScoped(typeof(IGenericReposatiry<>),typeof(GenericReposatiry<>));
             var app = builder.Build();
             await app.MigrateAndSeedAsync();
             // Configure the HTTP request pipeline.
